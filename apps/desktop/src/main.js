@@ -110,7 +110,7 @@ function scheduleDropReminder() {
   const delay = reminder - now
   setTimeout(() => {
     const notification = new Notification({
-      title: 'CIRCL — time to drop ⭕',
+      title: 'CIRCL: time to drop ⭕',
       body: 'Your circle is waiting for your daily check-in.',
       icon: path.join(__dirname, '..', 'assets', 'icon.png'),
     })

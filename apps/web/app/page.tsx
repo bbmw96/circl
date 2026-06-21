@@ -132,7 +132,7 @@ function Hero() {
             href="/waitlist"
             className="bg-amber text-midnight font-bold text-base px-8 py-4 rounded-full hover:bg-amber/90 transition-all hover:scale-105 active:scale-95"
           >
-            Start your circle — it&apos;s free
+            Start your circle, it&apos;s free
           </Link>
           <Link
             href="#how"
@@ -154,7 +154,7 @@ function StatBar() {
   const stats = [
     { value: '95%', label: 'goal completion with peer check-ins*' },
     { value: '3–8', label: 'people per circle (science-backed size)' },
-    { value: '15s', label: 'daily drop — all it takes' },
+    { value: '15s', label: 'daily drop: all it takes' },
   ]
 
   return (
@@ -175,7 +175,7 @@ function StatBar() {
         ))}
       </div>
       <p className="text-center text-frost/20 text-xs mt-6">
-        *American Society of Training and Development — peer accountability with structured check-ins
+        *American Society of Training and Development: peer accountability with structured check-ins
       </p>
     </section>
   )
@@ -186,7 +186,7 @@ function Features() {
     {
       icon: '⭕',
       title: 'Your Circle',
-      body: 'Form a circle with 3–8 people you already trust. A running group. A study cohort. A creative crew. Private by design — no public feeds, no follower counts, no performance.',
+      body: 'Form a circle with 3–8 people you already trust. A running group. A study cohort. A creative crew. Private by design: no public feeds, no follower counts, no performance.',
       colour: 'border-amber/20 bg-amber/5',
     },
     {
@@ -198,19 +198,19 @@ function Features() {
     {
       icon: '🧠',
       title: 'AI Circle Coach',
-      body: 'CIRCL\'s AI doesn\'t coach individuals — it reads your whole circle\'s energy. It spots patterns: who posts at night, who goes quiet mid-week, what the group needs. Then it tells you, together.',
+      body: 'CIRCL\'s AI doesn\'t coach individuals; it reads your whole circle\'s energy. It spots patterns: who posts at night, who goes quiet mid-week, what the group needs. Then it tells you, together.',
       colour: 'border-blue-400/20 bg-blue-400/5',
     },
     {
       icon: '🔥',
       title: 'Shared Streaks',
-      body: 'Your streak is the circle\'s streak. When one person misses, the whole circle feels it — gently. That social weight is exactly the accountability that makes goals happen.',
+      body: 'Your streak is the circle\'s streak. When one person misses, the whole circle feels it, gently. That social weight is exactly the accountability that makes goals happen.',
       colour: 'border-rose-400/20 bg-rose-400/5',
     },
     {
       icon: '☀️',
       title: 'Rest Days Built In',
-      body: 'Each circle gets 2 rest days per month, no questions asked. Miss a day without breaking your streak. Because the goal is progress, not perfection — and guilt is the enemy of habits.',
+      body: 'Each circle gets 2 rest days per month, no questions asked. Miss a day without breaking your streak. Because the goal is progress, not perfection, and guilt is the enemy of habits.',
       colour: 'border-yellow-400/20 bg-yellow-400/5',
     },
     {
@@ -386,7 +386,7 @@ function Pricing() {
           </div>
           {billing === 'circle' && (
             <p className="text-mint text-sm mt-3">
-              Save 43% when your whole circle pays together — viral by design.
+              Save 43% when your whole circle pays together. Viral by design.
             </p>
           )}
         </motion.div>

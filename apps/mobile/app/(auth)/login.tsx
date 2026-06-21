@@ -66,7 +66,7 @@ export default function LoginScreen() {
           {/* Heading */}
           <Text className="text-frost text-3xl font-black mb-2">Welcome back.</Text>
           <Text className="text-frost/45 mb-8 leading-relaxed">
-            Enter your email and we'll send a one-time code — no password needed.
+            Enter your email and we'll send a one-time code. No password needed.
           </Text>
 
           {/* Email input */}

@@ -111,7 +111,7 @@ export default function CirclesScreen() {
             Have you dropped today?
           </Text>
           <Text className="text-frost/45 text-center leading-relaxed mb-10">
-            Your circle is waiting. Keep your streak alive — share what you're working on.
+            Your circle is waiting. Keep your streak alive: share what you're working on.
           </Text>
           <TouchableOpacity
             onPress={handleDropNow}

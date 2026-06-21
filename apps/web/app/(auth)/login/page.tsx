@@ -62,7 +62,7 @@ export default function LoginPage() {
             <h1 className="text-2xl font-black text-frost mb-3">Check your inbox</h1>
             <p className="text-frost/50 leading-relaxed">
               We&apos;ve sent a magic link to <strong className="text-frost/80">{email}</strong>.
-              Click it to sign in — no password needed.
+              Click it to sign in. No password needed.
             </p>
             <button
               onClick={() => { setSent(false); setEmail('') }}
