@@ -63,7 +63,7 @@ export interface Database {
           created_at: string
         }
         Insert: Omit<Database['public']['Tables']['reactions']['Row'], 'id' | 'created_at'>
-        Update: never
+        Update: Partial<Omit<Database['public']['Tables']['reactions']['Row'], 'id' | 'created_at'>>
       }
       notifications: {
         Row: {
